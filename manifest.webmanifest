@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "VocabMaster PRO — IELTS 8.0",
+  "short_name": "VocabMaster",
+  "description": "IELTS and TOEFL vocabulary, reading, listening, speaking and IELTS 8.0 study planner.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f6f5",
+  "theme_color": "#312e81",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
