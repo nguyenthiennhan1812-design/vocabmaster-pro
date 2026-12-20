@@ -1,26 +1,29 @@
-VOCABMASTER PRO v11 — IELTS ACADEMY & GAME LAB
+VOCABMASTER PRO v12 — DRAGON SAGA & IELTS ACADEMY
 
-CẬP NHẬT TRÊN GITHUB PAGES (không cần tạo repo mới)
-1. Tải và giải nén ZIP.
-2. Mở repository đang chạy VocabMaster PRO.
-3. Chọn Code → Add file → Upload files.
-4. Tải 5 file bên trong lên thư mục gốc: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png. README_VI.txt chỉ để đọc, không bắt buộc upload.
-5. Xác nhận ghi đè các file cùng tên và nhấn Commit changes.
-6. Mở URL GitHub Pages bằng Chrome, đóng PWA cũ hoàn toàn rồi mở lại khi có mạng để nhận Service Worker v11.
+Gói v12 phát triển từ v11, giữ lại ứng dụng học IELTS và chế độ đấu trường Kiếm Sĩ Cưỡi Rồng 1v1/đấu máy. Bổ sung chiến dịch chơi đơn Dragon Saga.
 
-NÂNG CẤP V11
-- Academy với 19 bài học ngắn: Vocabulary, Listening, Reading, Writing, Speaking, Grammar, Exam Skills.
-- Game Lab với 9 chế độ: Mixed Challenge, Meaning Sprint, Spelling Test, Context Cloze, Audio Dictation, Sentence Builder, Synonym Hunter, 60-second Sprint, Memory Match.
-- Vocabulary Studio: tìm từ, nghe phát âm, SRS với nhắc lại ngày mai và giãn cách tăng dần.
-- Phòng luyện 4 kỹ năng. Writing có đếm từ, lưu bản nháp và checklist tự rà soát; Speaking có bộ hẹn giờ và Speech Recognition nếu trình duyệt hỗ trợ.
-- XP, cấp độ, checklist hằng ngày, lịch sử luyện tập, sổ lỗi và xuất/khôi phục tiến độ v11.
-- Đổi giọng Speaker A từ mặc định Sonia sang Abbey (giọng nữ Anh khác) khi phát hiện bạn vẫn dùng cặp mặc định trước đây; Speaker B giữ Thomas. Bạn có thể đổi lại trong Listening Voice Director.
-- Bổ sung ánh xạ hồ sơ voice cho Speaker A/B để các lựa chọn giọng đi cùng cấu hình Polly/Gemini tương ứng.
-- Service Worker v11 có cache riêng, chỉ dọn cache mang tiền tố VocabMaster và có thể cache tài nguyên CDN (Tailwind, fonts, icons) cho trải nghiệm offline tốt hơn.
+NỘI DUNG DRAGON SAGA
+- Chiến dịch 16 nhiệm vụ, 4 vùng đất: Thung lũng Ngọc Lục Bảo, Núi Lửa Tro Tàn, Thành Trì Băng Giá, Thánh Địa Nhật Thực.
+- 4 boss cuối vùng, boss có giai đoạn cuồng nộ khi máu xuống thấp.
+- Đấu theo lượt, đọc ý đồ địch và chọn: Kiếm thuật, Trảm Long, Long Viêm, Long Thuẫn, Lướt Ảnh, Thử thách IELTS, Long Hồn Phá và bình hồi phục.
+- Câu hỏi lấy từ kho từ vựng theo tiến trình độ khó; có bộ câu hỏi dự phòng nếu kho dữ liệu không sẵn sàng.
+- Lò rèn gồm kiếm, giáp, bùa nội năng và bình hồi phục.
+- 4 nhánh kỹ năng: Kiếm Tâm, Hỏa Long, Long Vệ, Minh Triết.
+- 3 hình thái rồng mở khóa theo cấp độ.
+- Nhiệm vụ ngày, vàng, XP, lên cấp, điểm kỹ năng, combo, huy hiệu thành tựu và lịch sử trận.
+- Âm thanh hiệu ứng Web Audio có thể bật/tắt.
+- Hồ sơ game lưu riêng, có xuất/nhập sao lưu JSON; không xóa hay ghi đè tiến độ VocabMaster IELTS khác.
+- Chơi lại nhiệm vụ đã qua nhận phần thưởng giảm để tránh farm vô hạn.
+
+CẬP NHẬT GITHUB PAGES
+1. Giải nén ZIP.
+2. Vào repository vocabmaster-pro → Code → Add file → Upload files.
+3. Tải các file trong thư mục gốc lên và ghi đè file trùng tên: index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png.
+4. Commit changes.
+5. Mở lại website bằng HTTPS. Service Worker cache đã đổi sang vocabmaster-v12-shell.
+6. Nếu PWA vẫn hiện bản cũ, đóng app, mở website bằng Chrome, tải lại trang rồi mở lại app.
 
 LƯU Ý
-- Học liệu và tiến độ v9/v10 được giữ nguyên trong bản index.html. Tiến độ v11 lưu riêng trên thiết bị này.
-- AI TTS, Cloud TTS và Speech Recognition cần Internet/dịch vụ bên ngoài và phụ thuộc thiết bị/trình duyệt. Không thể bảo đảm tất cả thiết bị phát cùng một chất giọng.
-- Audio TTS là bài luyện bổ trợ, không phải audio người thật trong đề IELTS chính thức.
-- Writing checklist, transcript Speaking, XP và điểm game không phải band score IELTS chính thức.
-- Nên xuất bản sao lưu định kỳ tại mục Progress.
+- Hồ sơ Dragon Saga lưu trên trình duyệt/thiết bị hiện tại, chưa đồng bộ nhiều thiết bị.
+- Đấu 1v1 online của chế độ cũ cần Internet và dịch vụ PeerJS hoạt động.
+- Câu hỏi lấy từ thư viện hiện có, không phải đề IELTS chính thức. Nội dung câu hỏi và độ khó có thể khác nhau theo dữ liệu từng bản.

@@ -1,5 +1,5 @@
-/* VocabMaster PRO v11 PWA service worker — versioned scoped cache with external asset fallback. */
-const CACHE='vocabmaster-v11-shell';
+/* VocabMaster PRO v12 PWA service worker — versioned scoped cache with external asset fallback. */
+const CACHE='vocabmaster-v12-shell';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const SCOPE_PATH=new URL(self.registration.scope).pathname;
 self.addEventListener('install',event=>{
