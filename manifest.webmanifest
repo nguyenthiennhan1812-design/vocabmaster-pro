@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "VocabMaster PRO — IELTS Academy",
-  "short_name": "VocabMaster",
-  "description": "IELTS vocabulary, adaptive spaced repetition, 19 lessons, 9 games, listening, reading, writing, speaking and progress tracking.",
+  "name": "VocabMaster PRO — Dragon Saga & IELTS Academy",
+  "short_name": "VocabMaster PRO",
+  "description": "IELTS Academy with 19 lessons, 9 games, 4 skills and Dragon Saga RPG campaign with 16 missions, bosses, equipment, talents and vocabulary challenges.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
