@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "VocabMaster PRO — IELTS 8.0",
+  "name": "VocabMaster PRO — IELTS Academy",
   "short_name": "VocabMaster",
-  "description": "IELTS and TOEFL vocabulary, reading, listening, speaking and IELTS 8.0 study planner.",
+  "description": "IELTS vocabulary, adaptive spaced repetition, 19 lessons, 9 games, listening, reading, writing, speaking and progress tracking.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
